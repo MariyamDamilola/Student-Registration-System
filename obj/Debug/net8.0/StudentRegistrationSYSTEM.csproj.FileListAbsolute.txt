@@ -1,0 +1,14 @@
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\StudentRegistrationSYSTEM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\StudentRegistrationSYSTEM.AssemblyInfoInputs.cache
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\StudentRegistrationSYSTEM.AssemblyInfo.cs
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\StudentRegistrationSYSTEM.csproj.CoreCompileInputs.cache
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\bin\Debug\net8.0\StudentRegistrationSYSTEM.exe
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\bin\Debug\net8.0\StudentRegistrationSYSTEM.deps.json
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\bin\Debug\net8.0\StudentRegistrationSYSTEM.runtimeconfig.json
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\bin\Debug\net8.0\StudentRegistrationSYSTEM.dll
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\bin\Debug\net8.0\StudentRegistrationSYSTEM.pdb
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\StudentRegistrationSYSTEM.dll
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\refint\StudentRegistrationSYSTEM.dll
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\StudentRegistrationSYSTEM.pdb
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\StudentRegistrationSYSTEM.genruntimeconfig.cache
+C:\Users\ANYTHING\RiderProjects\StudentRegistrationSYSTEM\obj\Debug\net8.0\ref\StudentRegistrationSYSTEM.dll
